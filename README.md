@@ -4,6 +4,8 @@ A real-time, interactive birthday page: a 20-candle voxel cake is "baked" layer 
 
 No build step, no framework, no video. Just open `index.html`.
 
+**Live:** https://carlsibug98-spec.github.io/birthday-ni-drie/
+
 ## Open it
 
 - **Easiest:** double-click `index.html` (works straight from disk; fonts are embedded so the letter renders offline).
